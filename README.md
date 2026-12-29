@@ -151,6 +151,10 @@ To beautify the code
 https://codebeautify.org/
 
 
+LobbyClip: two-photo hotel-lobby videos; free layout previews, paid MP4 generation.
+
+https://www.lobbyclip.com/
+
 Create AI-based videos in over 50+ languages.
 
 https://www.synthesia.io/
